@@ -1,0 +1,14 @@
+cupy==13.2
+packaging
+triton
+timm==0.4.12
+torchmetrics
+opencv-python
+imageio
+einops
+scikit-image
+lpips
+fvcore
+tensorboard
+causal_conv1d==1.0.0
+mamba_ssm==1.0.1
